@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Basta Furniture",
+    "slug": "basta-furniture",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.basta.furniture"
+    }
+  }
+}
